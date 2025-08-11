@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+cache/
+results/
+output_results/
+*.pdf
+sz000902_cached_results.csv
+.DS_Store
+Thumbs.db
+
